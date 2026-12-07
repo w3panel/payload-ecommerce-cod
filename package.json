@@ -16,7 +16,8 @@
   "files": [
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "NOTICE"
   ],
   "scripts": {
     "build": "bun run clean && rolldown -c && tsc --declaration --emitDeclarationOnly --outDir dist",
@@ -52,7 +53,7 @@
   },
   "homepage": "https://github.com/w3panel/payload-ecommerce-cod#readme",
   "author": "wtree",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "engines": {
     "node": ">=18.0.0"
   },

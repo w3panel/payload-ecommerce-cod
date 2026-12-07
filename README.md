@@ -3,7 +3,7 @@
 [![npm version](https://badge.fury.io/js/@wtree%2Fpayload-ecommerce-cod.svg)](https://www.npmjs.com/package/@wtree/payload-ecommerce-cod)
 [![CI](https://github.com/w3panel/payload-ecommerce-cod/actions/workflows/ci.yml/badge.svg)](https://github.com/w3panel/payload-ecommerce-cod/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/w3panel/payload-ecommerce-cod/branch/main/graph/badge.svg)](https://codecov.io/gh/w3panel/payload-ecommerce-cod)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 
 Cash on Delivery (COD) payment adapter for Payload CMS Ecommerce Plugin. This adapter follows the same structure as the official Stripe adapter and integrates seamlessly with Payload's ecommerce plugin.
 
@@ -462,7 +462,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development guidelines.
 
 ## License
 
-MIT - See [LICENSE](LICENSE) for details.
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Support
 
