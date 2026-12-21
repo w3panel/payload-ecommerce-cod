@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - **Breaking behavior:** `confirmOrder` no longer sets the transaction `status` to `succeeded` when the order is created. COD transactions remain `pending` until your application marks payment as collected (for example by updating `cod.paymentCollected` and `status` when cash is received at delivery).
+- The README and `package.json` link to [TechNewWings open source](https://technewwings.com/open-source)
 
 ## [1.0.0] - 2026-01-21
 

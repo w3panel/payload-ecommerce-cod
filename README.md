@@ -7,6 +7,8 @@
 
 Cash on Delivery (COD) payment adapter for Payload CMS Ecommerce Plugin. This adapter follows the same structure as the official Stripe adapter and integrates seamlessly with Payload's ecommerce plugin.
 
+Part of [TechNewWings open source](https://technewwings.com/open-source): Payload CMS plugins and tools built and maintained by TechNewWings.
+
 ## Features
 
 - ✅ Full Payload CMS Ecommerce Plugin compatibility
