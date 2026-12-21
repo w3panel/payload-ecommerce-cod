@@ -52,7 +52,10 @@
     "url": "https://github.com/w3panel/payload-ecommerce-cod/issues"
   },
   "homepage": "https://github.com/w3panel/payload-ecommerce-cod#readme",
-  "author": "wtree",
+  "author": {
+    "name": "wtree",
+    "url": "https://technewwings.com/open-source"
+  },
   "license": "Apache-2.0",
   "engines": {
     "node": ">=18.0.0"
